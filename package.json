@@ -1,0 +1,29 @@
+{
+  "name": "forkify",
+  "version": "1.0.0",
+  "description": "Recipe App",
+  "keywords": [
+    "Recipe",
+    "food"
+  ],
+  "homepage": "https://github.com/FelixPLee/App-building-experience#readme",
+  "bugs": {
+    "url": "https://github.com/FelixPLee/App-building-experience/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/FelixPLee/App-building-experience.git"
+  },
+  "license": "ISC",
+  "author": "FelixPLee",
+  "type": "commonjs",
+  "scripts": {
+    "start": "parcel index.html",
+    "build": "parcel build index.html"
+  },
+  "devDependencies": {
+    "@parcel/transformer-sass": "^2.16.0",
+    "parcel": "^2.16.0",
+    "sass": "^1.93.2"
+  }
+}

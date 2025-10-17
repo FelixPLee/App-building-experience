@@ -7,8 +7,9 @@ const timeout = function (s) {
     }, s * 1000);
   });
 };
-
+const APIKEY = '83e18f5f-6646-4be0-8388-fc46be3b440b';
 // NEW API URL (instead of the one shown in the video)
 // https://forkify-api.jonas.io
 
 ///////////////////////////////////////
+console.log('Felix');
